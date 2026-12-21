@@ -1,6 +1,6 @@
 # ARES Rover Lab
 
-**▶ [Play the simulation](https://azizulabedinazmi.dev/ares-rover-lab)** (also at [ares-rover-lab.vercel.app](https://ares-rover-lab.vercel.app)) · Built by **[Azizul Abedin Azmi](https://azizulabedinazmi.dev)**
+**▶ [Play the simulation](https://ares-rover-lab.vercel.app)** · [Project page](https://azizulabedinazmi.dev/ares-rover-lab) · Built by **[Azizul Abedin Azmi](https://azizulabedinazmi.dev)**
 
 A Mars rover simulator that runs in the browser. You pick a waypoint, the rover plans a route with slope-aware A*, and it drives the route on procedural terrain. Drop a rock in its path and it replans from wherever it is at that moment.
 
