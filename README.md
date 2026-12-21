@@ -1,5 +1,7 @@
 # ARES Rover Lab
 
+**Live demo: [ares-rover-lab.vercel.app](https://ares-rover-lab.vercel.app)**
+
 A Mars rover simulator that runs in the browser. You pick a waypoint, the rover plans a route with slope-aware A*, and it drives the route on procedural terrain. Drop a rock in its path and it replans from wherever it is at that moment.
 
 ![Rock dropped on the active route, live A* replan, rover takes the detour](media/replan.gif)
