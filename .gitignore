@@ -4,3 +4,5 @@ dist
 .DS_Store
 media/*.mp4
 media/linkedin-post.md
+
+.vercel

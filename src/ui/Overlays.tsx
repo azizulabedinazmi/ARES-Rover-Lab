@@ -1,8 +1,10 @@
+// ARES Rover Lab · Built by Azizul Abedin Azmi · https://azizulabedinazmi.dev
+// Copyright (c) 2026 Azizul Abedin Azmi. All rights reserved. See LICENSE.
 import { useEffect, useRef, useState } from 'react'
 import { sim, syncStore, useUI } from '../state/store'
 import { REHEARSE_LENGTH, rehearsal } from '../state/rehearse'
 import { actions } from '../state/actions'
-import { APP_NAME } from '../sim/config'
+import { APP_NAME, AUTHOR, AUTHOR_URL } from '../sim/config'
 import { STATUS_TEXT, STATUS_TONE, clockText, lmst } from './format'
 
 const LEVEL_TONE = { info: 'text-white/60', ok: 'text-ok', warn: 'text-accent', alert: 'text-bad' } as const
@@ -47,11 +49,25 @@ export const TopBar = ({ right }: { right?: React.ReactNode }) => {
           <span className="num text-white/40">SOL 0418 · LMST {lmst(s.missionTime)}</span>
           <span className="num hidden text-white/40 sm:inline">SITE {s.seed}</span>
         </div>
+        <Credit />
       </div>
       {right}
     </div>
   )
 }
+
+/** Author credit, always visible. */
+export const Credit = ({ className = '' }: { className?: string }) => (
+  <a
+    href={AUTHOR_URL}
+    target="_blank"
+    rel="noopener"
+    className={`pointer-events-auto mt-1.5 inline-flex items-center gap-1.5 text-[10.5px] tracking-wide text-white/55 transition-colors hover:text-accent ${className}`}
+  >
+    Built by <span className="font-medium text-white/85">{AUTHOR}</span>
+    <span className="num text-white/40">· {AUTHOR_URL.replace('https://', '')} ↗</span>
+  </a>
+)
 
 export const SiteButton = () => (
   <button className="btn pointer-events-auto !h-7 !px-2.5 !text-[10px]" onClick={() => actions.newSite()} disabled={useUI((s) => s.rehearse.phase !== 'off')} title="Generate a new procedural site">

@@ -1,3 +1,5 @@
+// ARES Rover Lab · Built by Azizul Abedin Azmi · https://azizulabedinazmi.dev
+// Copyright (c) 2026 Azizul Abedin Azmi. All rights reserved. See LICENSE.
 import { CELL, GRID, ROCK_MARGIN, ROVER, SITE_SIZE } from './config'
 import type { Rock, Terrain } from './terrain'
 

@@ -1,3 +1,5 @@
+// ARES Rover Lab · Built by Azizul Abedin Azmi · https://azizulabedinazmi.dev
+// Copyright (c) 2026 Azizul Abedin Azmi. All rights reserved. See LICENSE.
 import { create } from 'zustand'
 import { Sim, type DriveMode, type LogEntry, type ObstacleAlert, type Status } from '../sim/engine'
 import type { PlannerMode, Vec2 } from '../sim/planner'

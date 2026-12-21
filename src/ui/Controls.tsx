@@ -1,3 +1,5 @@
+// ARES Rover Lab · Built by Azizul Abedin Azmi · https://azizulabedinazmi.dev
+// Copyright (c) 2026 Azizul Abedin Azmi. All rights reserved. See LICENSE.
 import { useEffect, useRef, useState } from 'react'
 import { sim, syncStore, useUI, type CameraMode } from '../state/store'
 import { actions } from '../state/actions'

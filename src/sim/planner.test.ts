@@ -1,3 +1,5 @@
+// ARES Rover Lab · Built by Azizul Abedin Azmi · https://azizulabedinazmi.dev
+// Copyright (c) 2026 Azizul Abedin Azmi. All rights reserved. See LICENSE.
 import { describe, expect, it } from 'vitest'
 import { CELL, ROCK_MARGIN, ROVER } from './config'
 import { Sim } from './engine'

@@ -1,3 +1,5 @@
+// ARES Rover Lab · Built by Azizul Abedin Azmi · https://azizulabedinazmi.dev
+// Copyright (c) 2026 Azizul Abedin Azmi. All rights reserved. See LICENSE.
 /** Small deterministic PRNG (mulberry32). */
 export const mulberry32 = (seed: number) => {
   let a = seed >>> 0

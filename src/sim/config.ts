@@ -1,5 +1,9 @@
+// ARES Rover Lab · Built by Azizul Abedin Azmi · https://azizulabedinazmi.dev
+// Copyright (c) 2026 Azizul Abedin Azmi. All rights reserved. See LICENSE.
 /** Display name. Change it here and in index.html to rebrand the lab. */
 export const APP_NAME = 'ARES Rover Lab'
+export const AUTHOR = 'Azizul Abedin Azmi'
+export const AUTHOR_URL = 'https://azizulabedinazmi.dev'
 
 /** Side length of the drivable site in metres (centered on the origin). */
 export const SITE_SIZE = 260

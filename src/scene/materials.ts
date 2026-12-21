@@ -1,3 +1,5 @@
+// ARES Rover Lab · Built by Azizul Abedin Azmi · https://azizulabedinazmi.dev
+// Copyright (c) 2026 Azizul Abedin Azmi. All rights reserved. See LICENSE.
 import * as THREE from 'three'
 import { GRID, SITE_SIZE } from '../sim/config'
 import type { CostGrid } from '../sim/planner'

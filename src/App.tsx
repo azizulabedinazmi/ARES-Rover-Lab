@@ -1,10 +1,12 @@
+// ARES Rover Lab · Built by Azizul Abedin Azmi · https://azizulabedinazmi.dev
+// Copyright (c) 2026 Azizul Abedin Azmi. All rights reserved. See LICENSE.
 import { useEffect, useState } from 'react'
 import { Scene } from './scene/Scene'
 import { RoverCamPanel } from './ui/RoverCamPanel'
 import { MiniMap } from './ui/MiniMap'
 import { Telemetry } from './ui/Telemetry'
 import { CameraSwitch, ComparePanel, ControlDock } from './ui/Controls'
-import { DPad, EventLog, Hint, RehearseOverlay, SiteButton, Toast, TopBar, useKeyboard } from './ui/Overlays'
+import { Credit, DPad, EventLog, Hint, RehearseOverlay, SiteButton, Toast, TopBar, useKeyboard } from './ui/Overlays'
 import { sim, useUI } from './state/store'
 import { actions } from './state/actions'
 import { rehearsal } from './state/rehearse'
@@ -35,6 +37,7 @@ const NoWebGL = () => (
       <p className="text-sm leading-relaxed text-white/70">
         This lab renders the Martian surface with WebGL 2. Enable hardware acceleration in your browser settings, or open the page in a current version of Chrome, Edge, Firefox or Safari.
       </p>
+      <Credit className="mt-6" />
     </div>
   </div>
 )
