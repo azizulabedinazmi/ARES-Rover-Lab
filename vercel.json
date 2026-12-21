@@ -1,4 +1,8 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [{ "source": "/ares-rover-lab/:path*", "destination": "/:path*" }]
+  "rewrites": [
+    { "source": "/ares-rover-lab", "destination": "/index.html" },
+    { "source": "/ares-rover-lab/", "destination": "/index.html" },
+    { "source": "/ares-rover-lab/:path+", "destination": "/:path+" }
+  ]
 }
