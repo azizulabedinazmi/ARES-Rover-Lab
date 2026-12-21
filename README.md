@@ -6,7 +6,7 @@ A Mars rover simulator that runs in the browser. You pick a waypoint, the rover 
 
 ![Rock dropped on the active route, live A* replan, rover takes the detour](media/replan.gif)
 
-*The rehearsal sequence, recorded from the production build at 2× speed. A rock lands 15 m ahead on the cyan route. A* replans from the rover's current position in about 1 ms, and the rover follows the detour.*
+*1600×900, recorded from the production build at 2× speed. A rock lands on the cyan route. A* replans from the rover's current position in 0.5 ms (see the mission log), and the rover follows the detour.*
 
 ## What it does
 
